@@ -95,3 +95,55 @@ The name of the solutions as per above screenshot .
 
 You can add multiple groups and then assign the group for specific maps. With this you can group settings, e.g. for which maps you want to run initial sync. 
 
+### name
+
+The name of the group, free to specify
+
+### initialSync
+
+values true/false. Defines if the initial sync should be ran for the maps. Be aware initial sync will be only executed in combination of runMode “deployInitialSync”. 
+
+### targetState
+
+defines what the target state is supposed to be after deployment. E.g. you deploy your solution / maps. A change has been detected on Customers V3 which is not running. If the target state is “Running” it will run the map, if you specify “Keep” it will remain in the status it was before the deployment.
+
+Values: Running, Stopped, Keep 
+
+### exceptionHandling
+
+Defines the exception handling for initial sync. 
+
+ignore = just continue with next map regardless of errors, skip = Skip initial sync, stop = stop process
+
+### retry
+
+Retry initial sync if there are self-referencing records detected, e.g. Customers with an invoice account when the customer account gets synced before the invoice account you will receive an error. 
+
+## Section: MapConfigs
+
+### mapName
+
+The name of the map (Technical name) 
+
+### version
+
+The map version which should be applied. Actual versions can be used, e.g. 1.2.0.0 or the special value “latest” can be used then it will search for the highest version.
+
+### authors
+
+Publishers / authors which should be considered when selecting the highest version. If you have custom map version you probably want only the custom publisher to be picked up. 
+
+Special value “Any” then it will pick the highest version regardless of the author. 
+
+### keys
+
+Integration keys separated by a comma. 
+
+### group
+
+The group name specified in section “groups”. 
+
+### master
+
+Master for the initial sync, Values: CE / FO
+
