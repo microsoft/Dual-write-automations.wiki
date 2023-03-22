@@ -17,3 +17,6 @@ After that the token will be used to execute API calls directly to the backend w
 The concept of the tool runs on configuration files. For a custom integration firstly a configuration file must be retrieved from a manual setup instance.  
 
 The best config file you can get from a working and running Dual-Write instance of yours. The config file can be then re-used on any other target environment with the same setup and can be modified in the process of further modifications.
+
+
+![ProcessImage](https://user-images.githubusercontent.com/33001436/226855333-40f04d2f-9b6d-42db-b023-d52072061c69.jpg)
