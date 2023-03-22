@@ -79,6 +79,9 @@ The configuration file that will be used for the current execution. Lists all av
 ### 9. Edit config
 
 Opens the visual configuration editor. The config can be also edited in a notepad.
+
+![EditConfig](https://user-images.githubusercontent.com/33001436/226863993-fe101f2e-2322-4d6d-a130-aa7a3a430045.jpg)
+
  
 ### 10. Start
 
