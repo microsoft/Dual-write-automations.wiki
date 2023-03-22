@@ -1,2 +1,0 @@
-1.	Please make sure you have .NET 6 runtime installed ([Download .NET 6.0 (Linux, macOS, and Windows) (microsoft.com)](https://dotnet.microsoft.com/en-us/download/dotnet/6.0))
-2.	Microsoft Edge Browser needs to be installed
